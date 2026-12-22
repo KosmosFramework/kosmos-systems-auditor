@@ -1,5 +1,5 @@
 # Master Reference File (MRF)
-# Author: Clinton Alden, DeepSeek r1/r2, Claude Opus 4.6
+!# Author: Clinton Alden, DeepSeek r1/r2, Claude Opus 4.6
 # Version 2.7 — OCF Cap Removal, Magnitude-Legitimacy Conflation, NDAA Validation Integration
 # Version History:
 # v1.5 - Added workflow, Updated FDP ET Formula to include penalty for withheld policies
